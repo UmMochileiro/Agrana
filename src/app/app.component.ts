@@ -19,7 +19,7 @@ export class AppComponent {
   currentRoute = '';
 
   // Rotas onde o menu deve aparecer
-  private menuRoutes = ['/dashboard', '/relatorios'];
+  private menuRoutes = ['/dashboard', '/transacoes', '/metas', '/relatorio'];
   
   // Rotas onde o menu NÃO deve aparecer
   private noMenuRoutes = ['/login', '/register', '/inicio', '/'];
