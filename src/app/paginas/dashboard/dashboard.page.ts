@@ -26,6 +26,25 @@ import {
   IonList, 
   IonPopover 
 } from '@ionic/angular/standalone';
+import { addIcons } from 'ionicons';
+import {
+  homeOutline,
+  restaurantOutline,
+  carOutline,
+  ellipsisHorizontalOutline,
+  walletOutline,
+  arrowDownOutline,
+  arrowUpOutline,
+  addOutline,
+  listOutline,
+  cardOutline,
+  trendingUpOutline,
+  barChartOutline,
+  receiptOutline,
+  settingsOutline,
+  logOutOutline,
+  closeOutline
+} from 'ionicons/icons';
 
 @Component({
   selector: 'app-dashboard',
@@ -105,7 +124,26 @@ export class DashboardPage implements OnInit, OnDestroy {
     private financialService: FinancialService,
     private databaseService: DatabaseService,
     private router: Router
-  ) {}
+  ) {
+    addIcons({
+      homeOutline,
+      restaurantOutline,
+      carOutline,
+      ellipsisHorizontalOutline,
+      walletOutline,
+      arrowDownOutline,
+      arrowUpOutline,
+      addOutline,
+      listOutline,
+      cardOutline,
+      trendingUpOutline,
+      barChartOutline,
+      receiptOutline,
+      settingsOutline,
+      logOutOutline,
+      closeOutline
+    });
+  }
 
   ngOnInit() {
     // Obter dados do usuário autenticado

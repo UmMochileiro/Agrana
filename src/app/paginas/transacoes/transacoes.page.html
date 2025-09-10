@@ -113,7 +113,7 @@
         <div class="empty-state" *ngIf="filteredTransactions.length === 0">
           <ion-icon name="receipt-outline"></ion-icon>
           <h3>Nenhuma transação encontrada</h3>
-          <p>Suas transações da API do Pluggy aparecerão aqui.</p>
+          <p>Suas transações aparecerão aqui.</p>
           <ion-button fill="solid" color="primary" (click)="loadTransactions()">
             <ion-icon name="refresh" slot="start"></ion-icon>
             Recarregar Transações
@@ -130,7 +130,7 @@
           (click)="testRandomTransaction()"
           class="test-btn">
           <ion-icon name="flask" slot="start"></ion-icon>
-          Testar Transação Aleatória Pluggy
+          Testar Transação Aleatória
         </ion-button>
       </div>
     </ion-card-content>

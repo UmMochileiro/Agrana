@@ -1,74 +1,94 @@
 // Dashboard principal
 .dashboard-content {
-  background: #f8f9fa;
-  padding: 0;
+position: relative;
+background: #fff !important;
+min-height: 100vh;
+padding: 0;
+}
+
+body, ion-app {
+  background: #fff !important;
 }
 
 // Header moderno
 .modern-header {
-  background: linear-gradient(135deg, var(--ion-color-primary), var(--ion-color-secondary));
-  color: white;
-  padding: 60px 20px 40px;
-  position: relative;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  padding: 32px 16px 24px;
+  background: linear-gradient(135deg, #ffa76a 0%, #aeefff 100%);
+  border-radius: 0 0 32px 32px;
+  box-shadow: 0 8px 32px rgba(255, 183, 77, 0.08);
   
   .header-content {
     .user-greeting {
       display: flex;
-      justify-content: space-between;
+      justify-content: center;
       align-items: center;
-      margin-bottom: 16px;
-      
+      gap: 18px;
+      margin-bottom: 12px;
       .greeting-text h1 {
-        font-size: 24px;
-        font-weight: 300;
+        font-size: 2rem;
+        font-weight: 700;
         margin: 0;
+        color: #ffffff;
+        letter-spacing: 0.5px;
       }
-      
       .user-avatar {
         .clickable-avatar {
-          width: 50px;
-          height: 50px;
-          border: 3px solid rgba(255, 255, 255, 0.3);
+          width: 56px;
+          height: 56px;
+          border: 3px solid #fff7f0;
+          box-shadow: 0 2px 12px rgba(255, 183, 77, 0.08);
         }
       }
     }
-    
     .header-subtitle {
-      font-size: 16px;
+      font-size: 1.1rem;
       opacity: 0.8;
-      margin: 0;
+      margin: 100;
+      color: #fcfcfc;
+      font-weight: 500;
+      text-align: center;
     }
   }
 }
 
 // Cards de saldo
 .balance-cards-container {
-  margin: -30px 16px 0;
+ margin: 120px 16px 0;
+display: flex;
+flex-direction: column;
+gap: 18px;
   
   .main-balance-card {
-    background: white;
-    border-radius: 16px;
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
-    margin-bottom: 16px;
+ min-height: 120px;
+margin: 0;
+width: 100%;
+display: flex;
+align-items: center;
+justify-content: center;
+background: #fff;
     
     .balance-header {
-      display: flex;
-      align-items: center;
-      margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 18px;
       
       .balance-icon {
-        width: 50px;
-        height: 50px;
-        background: linear-gradient(135deg, var(--ion-color-primary), var(--ion-color-secondary));
-        border-radius: 12px;
+        width: 54px;
+        height: 54px;
+        background: linear-gradient(135deg, #ffa76a 0%, #aeefff 100%);
+        border-radius: 16px;
         display: flex;
         align-items: center;
         justify-content: center;
         margin-right: 16px;
-        
         ion-icon {
-          font-size: 24px;
-          color: white;
+          font-size: 28px;
+          color: #fff;
         }
       }
       
@@ -76,38 +96,36 @@
         flex: 1;
         
         .balance-label {
-          font-size: 14px;
-          color: var(--ion-color-medium);
+          font-size: 1rem;
+          color: #bdbdbd;
           margin: 0 0 4px 0;
         }
-        
         .balance-amount {
-          font-size: 32px;
+          font-size: 2.2rem;
           font-weight: 700;
           margin: 0;
-          color: var(--ion-color-dark);
+          color: #333;
         }
       }
     }
     
     .quick-actions {
       display: flex;
-      gap: 8px;
+      gap: 10px;
       justify-content: space-between;
-      
       .quick-action-btn {
         flex: 1;
         margin: 0;
-        border-radius: 8px;
-        --color: var(--ion-color-primary);
-        
+        border-radius: 14px;
+        --color: #ffa76a;
+        background: #fff7f0;
+        box-shadow: 0 2px 8px rgba(255, 183, 77, 0.07);
         ion-icon {
           margin-right: 4px;
-          font-size: 16px;
+          font-size: 18px;
         }
-        
         span {
-          font-size: 12px;
+          font-size: 1rem;
           font-weight: 600;
         }
       }
@@ -115,35 +133,34 @@
   }
   
   .mini-cards-row {
-    display: flex;
-    gap: 12px;
+  display: flex;
+  gap: 14px;
     
     .mini-card {
       flex: 1;
       margin: 0;
-      
+      border-radius: 18px;
+      box-shadow: 0 2px 8px rgba(255, 183, 77, 0.07);
+      background: #fff;
       .card-header {
         display: flex;
         align-items: center;
         gap: 8px;
         margin-bottom: 8px;
-        
         .card-title {
-          font-size: 13px;
-          font-weight: 500;
-          color: var(--ion-color-medium);
+          font-size: 1rem;
+          font-weight: 600;
+          color: #ffa76a;
         }
       }
-      
       .card-amount {
-        font-size: 16px;
-        font-weight: 600;
-        color: var(--ion-color-dark);
+        font-size: 1.1rem;
+        font-weight: 700;
+        color: #333;
       }
-      
       .card-subtitle {
-        font-size: 11px;
-        color: var(--ion-color-medium);
+        font-size: 0.95rem;
+        color: #bdbdbd;
         margin-top: 4px;
       }
     }
@@ -152,11 +169,11 @@
 
 // Seções do conteúdo
 .section-container {
-  margin: 16px;
-  background: white;
-  border-radius: 16px;
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
-  padding: 20px;
+  margin: 18px;
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 8px 32px rgba(255, 183, 77, 0.10);
+  padding: 28px 18px 18px 18px;
   
   .section-header {
     display: flex;
@@ -165,16 +182,16 @@
     margin-bottom: 20px;
     
     h3 {
-      font-size: 18px;
-      font-weight: 600;
-      color: var(--ion-color-dark);
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #ffa76a;
       margin: 0;
+      letter-spacing: 0.2px;
     }
-    
     p {
-      font-size: 16px;
+      font-size: 1.08rem;
       font-weight: 600;
-      color: var(--ion-color-medium);
+      color: #bdbdbd;
       margin: 0;
     }
   }
@@ -186,33 +203,28 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 16px;
-    
+    margin-bottom: 14px;
     &:last-child {
       margin-bottom: 0;
     }
-    
     .category-info {
       display: flex;
       align-items: center;
-      gap: 12px;
-      
+      gap: 10px;
       .category-icon {
-        font-size: 20px;
-        color: var(--ion-color-primary);
+        font-size: 1.2rem;
+        color: #ffa76a;
       }
-      
       .category-name {
-        font-size: 14px;
-        font-weight: 500;
-        color: var(--ion-color-dark);
+        font-size: 1rem;
+        font-weight: 600;
+        color: #333;
       }
     }
-    
     .category-amount {
-      font-size: 14px;
-      font-weight: 600;
-      color: var(--ion-color-medium);
+      font-size: 1rem;
+      font-weight: 700;
+      color: #bdbdbd;
     }
   }
 }
@@ -222,64 +234,54 @@
   .transaction-item {
     display: flex;
     align-items: center;
-    padding: 12px 0;
-    border-bottom: 1px solid #f0f0f0;
-    
+    padding: 10px 0;
+    border-bottom: 1px solid #f3f3f3;
     &:last-child {
       border-bottom: none;
     }
-    
     .transaction-info {
       display: flex;
       align-items: center;
       flex: 1;
-      
       .transaction-icon {
-        width: 40px;
-        height: 40px;
+        width: 38px;
+        height: 38px;
         border-radius: 50%;
         display: flex;
         align-items: center;
         justify-content: center;
-        margin-right: 12px;
-        
+        margin-right: 10px;
         &.income {
-          background: rgba(45, 211, 111, 0.1);
-          color: var(--ion-color-success);
+          background: #e3f6ee;
+          color: #00c896;
         }
-        
         &.expense {
-          background: rgba(235, 68, 90, 0.1);
-          color: var(--ion-color-danger);
+          background: #ffe3e3;
+          color: #ff6b6b;
         }
       }
-      
       .transaction-details {
         h4 {
-          font-size: 14px;
-          font-weight: 500;
+          font-size: 1rem;
+          font-weight: 600;
           margin: 0 0 2px 0;
-          color: var(--ion-color-dark);
+          color: #333;
         }
-        
         p {
-          font-size: 12px;
-          color: var(--ion-color-medium);
+          font-size: 0.95rem;
+          color: #bdbdbd;
           margin: 0;
         }
       }
     }
-    
     .transaction-amount {
-      font-size: 14px;
-      font-weight: 600;
-      
+      font-size: 1rem;
+      font-weight: 700;
       &.income {
-        color: var(--ion-color-success);
+        color: #00c896;
       }
-      
       &.expense {
-        color: var(--ion-color-danger);
+        color: #ff6b6b;
       }
     }
   }
@@ -288,16 +290,15 @@
 // Estado vazio
 .empty-state {
   text-align: center;
-  padding: 40px 20px;
-  color: var(--ion-color-medium);
-  
+  padding: 32px 12px;
+  color: #bdbdbd;
   ion-icon {
-    font-size: 48px;
-    margin-bottom: 16px;
+    font-size: 2.2rem;
+    margin-bottom: 12px;
+    color: #ffa76a;
   }
-  
   p {
-    font-size: 14px;
+    font-size: 1rem;
     margin: 0;
   }
 }
@@ -306,21 +307,19 @@
 .savings-goal {
   .goal-info {
     p {
-      font-size: 14px;
-      color: var(--ion-color-medium);
+      font-size: 1rem;
+      color: #bdbdbd;
       margin: 0 0 12px 0;
     }
-    
     .progress-bar {
-      height: 8px;
-      background: #f0f0f0;
-      border-radius: 4px;
+      height: 10px;
+      background: #f3f3f3;
+      border-radius: 6px;
       overflow: hidden;
-      
       .progress-fill {
         height: 100%;
-        background: linear-gradient(90deg, var(--ion-color-primary), var(--ion-color-secondary));
-        border-radius: 4px;
+        background: linear-gradient(90deg, #ffa76a, #aeefff);
+        border-radius: 6px;
         transition: width 0.3s ease;
       }
     }
@@ -330,33 +329,38 @@
 // Formulário de transação
 .transaction-form {
   padding: 20px;
-  
   .form-actions {
     margin-top: 20px;
+    ion-button {
+      border-radius: 14px;
+      font-size: 1rem;
+      font-weight: 600;
+      background: #ffa76a;
+      color: #fff;
+      box-shadow: 0 2px 8px rgba(255, 183, 77, 0.07);
+    }
   }
 }
 
 // Responsividade
 @media (max-width: 480px) {
   .modern-header {
-    padding: 40px 16px 30px;
-    
+    padding: 32px 8px 18px;
+    border-radius: 0 0 18px 18px;
     .user-greeting .greeting-text h1 {
-      font-size: 20px;
+      font-size: 1.2rem;
     }
   }
-  
   .balance-cards-container {
-    margin: -20px 12px 0;
-    
+    margin: -18px 6px 0;
     .mini-cards-row {
       flex-direction: column;
       gap: 8px;
     }
   }
-  
   .section-container {
-    margin: 12px;
-    padding: 16px;
+    margin: 8px;
+    padding: 10px 4px 8px 4px;
+    border-radius: 12px;
   }
 }
